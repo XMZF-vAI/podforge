@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "podforge",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/app", "/app/", "/auth/*"]
+  },
+  "vars": {
+    "S3_BUCKET": "xmzfstudio5gb",
+    "WORK_TTL_DAYS": "7",
+    "DAILY_TOKEN_LIMIT": "5000000",
+    "DAILY_WORK_LIMIT": "8"
+  },
+  "kv_namespaces": [
+    { "binding": "SYNC", "id": "e1523472beca4805aae2d2413c325aae" }
+  ],
+  "routes": [
+    { "pattern": "pf.xmzf.space", "zone_name": "xmzf.space", "custom_domain": true }
+  ]
+}

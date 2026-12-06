@@ -1,0 +1,3 @@
+MINIMAX_API_KEY=your-minimax-api-key
+RENGINE_SOFT_TOKEN=your-rengine-soft-token
+JWT_SECRET=your-random-jwt-secret

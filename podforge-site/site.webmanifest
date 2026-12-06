@@ -1,0 +1,13 @@
+{
+  "name": "播客工坊 PodForge",
+  "short_name": "播客工坊",
+  "description": "把想法锻造成能听的播客",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    { "src": "/icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}
